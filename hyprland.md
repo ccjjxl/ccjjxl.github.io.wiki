@@ -4,9 +4,9 @@ yay -S waybar-hyprland
 
 pacman -S xdg-desktop-portal-hyprland
 
+cp /usr/share/hyprland/hyprland.conf  ~/.config/hypr/hyprland.conf
 
-
-
+exec Hyprland .zprofile
 pipewire
 
 wireplumber
