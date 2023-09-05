@@ -20,6 +20,8 @@ pacman -S mako
 
 pacman -S pavucontrol
 
+yay -S cava
+
 ------
 
 
