@@ -16,6 +16,10 @@ yay -S wlogout
 
 pacman -S swaylock
 
+pacman -S mako
+
+pacman -S pavucontrol
+
 ------
 
 
