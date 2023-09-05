@@ -12,6 +12,10 @@ pacman -S python-requests
 
 sudo pacman -S wofi
 
+yay -S wlogout
+
+pacman -S swaylock
+
 ------
 
 
