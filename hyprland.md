@@ -22,6 +22,9 @@ pacman -S pavucontrol
 
 yay -S cava
 
+pacman -S grim slurp
+
+
 ------
 
 
