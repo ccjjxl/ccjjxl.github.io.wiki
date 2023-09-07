@@ -15,7 +15,7 @@ yay -S tex-gyre-fonts otf-libertinus noto-fonts-emoji
 
 sudo nvim /etc/fonts/local.conf
 
-
+```
 <?xml version='1.0'?>
 <!DOCTYPE fontconfig SYSTEM 'fonts.dtd'>
 <fontconfig>
@@ -138,7 +138,7 @@ sudo nvim /etc/fonts/local.conf
     </prefer>
   </alias>
 </fontconfig>
-
+```
 
 Goto Settings
 Select Customize Fonts under Appearences
