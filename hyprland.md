@@ -16,6 +16,9 @@ yay -S wlogout
 
 pacman -S swaylock
 
+
+https://www.gnome-look.org/p/1914825
+
 pacman -S mako
 
 pacman -S pavucontrol
