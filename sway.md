@@ -1,7 +1,7 @@
 ## install sway
 
 ```bash
- sudo pacman -S sway swaybg swayidle swaylock  wmenu foot 
+ sudo pacman -S sway swaybg swayidle swaylock  wmenu foot  waybar swaync
 ```
 
 
