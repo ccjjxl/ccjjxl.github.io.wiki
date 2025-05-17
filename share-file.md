@@ -42,6 +42,8 @@ services:
     volumes:
       - ./config:/config
       - /home/ccjjxl/share/movie:/data/movies:ro
+    devices:
+      - "/dev/dri:/dev/dri"
     ports:
       - 8096:8096
     restart: unless-stopped
