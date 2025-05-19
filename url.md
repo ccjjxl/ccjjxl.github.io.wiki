@@ -1,0 +1,1 @@
+[waybar](https://github.com/Alexxami/RiverWM-dots)
