@@ -1,0 +1,6 @@
+org.springframework.boot.SpringApplication#run(java.lang.String...)
+org.springframework.boot.SpringApplication#createApplicationContext
+
+org.springframework.boot.web.servlet.context.ServletWebServerApplicationContextFactory#createContext
+
+org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext
