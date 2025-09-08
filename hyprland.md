@@ -47,3 +47,5 @@ https://github.com/Fausto-Korpsvart/Tokyo-Night-GTK-Theme
 https://github.com/ful1e5/Bibata_Cursor
 
 https://github.com/JaKooLit/Hyprland-v3.1/tree/main
+
+https://qiedd.com/1858.html
